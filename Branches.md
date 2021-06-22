@@ -2,4 +2,4 @@
 Latest guide and code base live on `openliberty.io`
 
 ### staging
-Guide and code base for verification before commit to master
+Guide and code base for verification before commit to the prod branch
